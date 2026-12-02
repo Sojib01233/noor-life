@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#065f46">
+  <meta name="description" content="NOOR LIFE — ২১ ও ৪০ দিনের নামাজ চ্যালেঞ্জ">
+  <title>NOOR LIFE — পাঁচ ওয়াক্ত নামাজ</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.webmanifest">
+</head>
+<body>
+<a class="skip-link" href="#main">মূল কনটেন্টে যান</a>
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="brand" href="#home" aria-label="NOOR LIFE হোম"><span class="moon">☪</span><span><b>NOOR LIFE</b><small>পাঁচ ওয়াক্ত নামাজ</small></span></a>
+    <button class="icon-btn menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="মেনু খুলুন">☰</button>
+    <nav id="mainNav" class="nav-links" aria-label="প্রধান মেনু">
+      <a href="#home" data-route="home">হোম</a>
+      <a href="#campaigns" data-route="campaigns">ক্যাম্পেইন</a>
+      <a href="#stats" data-route="stats">পরিসংখ্যান</a>
+      <a href="#prizes" data-route="prizes">পুরস্কার</a>
+      <a href="#donate" data-route="donate">ডোনেশন</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="lang" data-lang="bn" aria-label="বাংলা">বাংলা</button>
+      <button class="lang" data-lang="en" aria-label="English">EN</button>
+      <span id="authButtons"></span>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <div id="notice" class="notice" role="status" aria-live="polite"></div>
+  <div id="app" tabindex="-1"></div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p><b>NOOR LIFE</b> — নামাজ, পয়েন্ট ও পুরস্কার।</p>
+    <p class="muted">রিয়েল-টাইম পরিসংখ্যান • সার্ভার-যাচাইকৃত পেমেন্ট •গোপনীয় পরিচয়পত্র</p>
+  </div>
+</footer>
+
+<div class="modal-backdrop" id="modal" hidden>
+  <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="icon-btn modal-close" id="modalClose" aria-label="বন্ধ করুন">×</button>
+    <h2 id="modalTitle"></h2>
+    <div id="modalBody"></div>
+  </section>
+</div>
+
+<template id="loadingTemplate"><div class="card center"><span class="spinner" aria-hidden="true"></span> লোড হচ্ছে…</div></template>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

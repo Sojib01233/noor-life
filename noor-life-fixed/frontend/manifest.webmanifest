@@ -1,0 +1,10 @@
+{
+  "name": "NOOR LIFE",
+  "short_name": "NOOR LIFE",
+  "start_url": "./index.html#home",
+  "display": "standalone",
+  "background_color": "#f5f8f5",
+  "theme_color": "#065f46",
+  "lang": "bn",
+  "icons": []
+}

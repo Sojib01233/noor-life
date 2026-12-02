@@ -1,0 +1,171 @@
+{
+  "passes": [
+    {
+      "name": "home renders hero",
+      "detail": ""
+    },
+    {
+      "name": "home has no fake ticker",
+      "detail": ""
+    },
+    {
+      "name": "stats source is live database",
+      "detail": ""
+    },
+    {
+      "name": "route #campaigns renders",
+      "detail": "NOOR LIFE ক্যাম্পেইন  ২১ ও ৪০ দিনের চ্যালেঞ্জে যোগ দিন, নামাজের সময়সূচি অনুযায়"
+    },
+    {
+      "name": "route #stats renders",
+      "detail": "লাইভ ডেটাবেস লাইভ পরিসংখ্যান  এই সংখ্যাগুলো সরাসরি ডেটাবেসের যাচাইকৃত তথ্য থেকে "
+    },
+    {
+      "name": "route #prizes renders",
+      "detail": "পুরস্কার বিতরণ পুরস্কার বিতরণ  দুই ক্যাম্পেইনের হিসাব ও লিডারবোর্ড সম্পূর্ণ আলাদ"
+    },
+    {
+      "name": "route #donate renders",
+      "detail": "ডোনেশন / স্পন্সর ডোনেশন / স্পন্সর  আপনার TrxID জমা দিন। অ্যাডমিন যাচাই করার পরেই"
+    },
+    {
+      "name": "route #login renders",
+      "detail": "আপনার অ্যাকাউন্টে লগইন করুন ইমেইল পাসওয়ার্ড লগইন  অ্যাকাউন্ট নেই? রেজিস্ট্রেশন "
+    },
+    {
+      "name": "route #register renders",
+      "detail": "নতুন অ্যাকাউন্ট তৈরি করুন সম্পূর্ণ নাম * ইমেইল * মোবাইল নম্বর * বিভাগ * জেলা * উ"
+    },
+    {
+      "name": "English toggle works",
+      "detail": ""
+    },
+    {
+      "name": "language persists across route",
+      "detail": ""
+    },
+    {
+      "name": "user login reaches dashboard",
+      "detail": ""
+    },
+    {
+      "name": "user identity shown",
+      "detail": ""
+    },
+    {
+      "name": "dashboard/overview renders",
+      "detail": "সারসংক্ষেপ ↻ Refresh 0 মোট পয়েন্ট 0 আমার ক্যাম্পেইন verified অবস্থা আমার প্রোফাইল সম্পূর্"
+    },
+    {
+      "name": "dashboard/profile renders",
+      "detail": "আমার প্রোফাইল ↻ Refresh 0 মোট পয়েন্ট 0 আমার ক্যাম্পেইন verified অবস্থা আমার প্রোফাইল সম্প"
+    },
+    {
+      "name": "dashboard/campaigns renders",
+      "detail": "আমার ক্যাম্পেইন ↻ Refresh আপনি এখনো কোনো সক্রিয় ক্যাম্পেইনে নেই আগে ক্যাম্পেইনে জয়েন করু"
+    },
+    {
+      "name": "dashboard/tracker renders",
+      "detail": "নামাজ ট্র্যাকার ↻ Refresh আপনি এখনো কোনো সক্রিয় ক্যাম্পেইনে নেই আগে ক্যাম্পেইনে জয়েন করু"
+    },
+    {
+      "name": "dashboard/progress renders",
+      "detail": "অগ্রগতি ↻ Refresh 0 সম্পন্ন নামাজ 0 নামাজের রেকর্ড আপনি এখনো কোনো সক্রিয় ক্যাম্পেইনে নেই "
+    },
+    {
+      "name": "dashboard/leaderboard renders",
+      "detail": "লিডারবোর্ড ↻ Refresh আপনি এখনো কোনো সক্রিয় ক্যাম্পেইনে নেই আগে ক্যাম্পেইনে জয়েন করুন"
+    },
+    {
+      "name": "dashboard/setup renders",
+      "detail": "নামাজের সময় ↻ Refresh  নতুন বা পরিবর্তিত সময়সূচি অ্যাডমিন অনুমোদনের আগে কার্যকর হবে না। "
+    },
+    {
+      "name": "dashboard/alarms renders",
+      "detail": "অ্যালার্ম সেটিংস ↻ Refresh 🔔 অ্যালার্ম সেটিংস  ব্রাউজার বন্ধ থাকলেও server-sent Web Push "
+    },
+    {
+      "name": "dashboard/payments renders",
+      "detail": "পেমেন্ট ইতিহাস ↻ Refresh এখনো কোনো তথ্য নেই"
+    },
+    {
+      "name": "dashboard/donations renders",
+      "detail": "ডোনেশন ইতিহাস ↻ Refresh এখনো কোনো তথ্য নেই 💝 ডোনেশন"
+    },
+    {
+      "name": "dashboard/notifications renders",
+      "detail": "নোটিফিকেশন ↻ Refresh Your ID was verified. Your account is active. ২/১২/২০২৬, ৮:১১:৫১ AM"
+    },
+    {
+      "name": "join creates pending membership",
+      "detail": "আমার ক্যাম্পেইন ↻ Refresh 21 দিন যাচাইয়ের অপেক্ষায়  ক্যাম্পেইন অগ্রগতি: 0%  সম্পন্ন নামাজ: 0/105 মোট পয়েন্ট: 0/1050 অতিবাহিত দিন: 0/21  এখনো পুরস্কারের যোগ্য"
+    },
+    {
+      "name": "no active tracker before verification",
+      "detail": ""
+    },
+    {
+      "name": "mobile menu opens",
+      "detail": ""
+    },
+    {
+      "name": "admin login reaches admin panel",
+      "detail": ""
+    },
+    {
+      "name": "admin/overview renders",
+      "detail": "সারসংক্ষেপ ↻ Refresh 3 মোট ব্যবহারকারী 2 অংশগ্রহণকারী 2 পেমেন্ট 0 ব্যবহারকারী 0 ডোনেশন 0 ম"
+    },
+    {
+      "name": "admin/users renders",
+      "detail": "ব্যবহারকারী ↻ Refresh নাম\tইমেইল\tমোবাইল নম্বর\tজেলা\tঅবস্থা\tঅ্যাকশন E2E Test User\te2e17961991"
+    },
+    {
+      "name": "admin/payments renders",
+      "detail": "পেমেন্ট ↻ Refresh তারিখ\tনাম\tধরন\tপেমেন্ট মাধ্যম\tলেনদেন নম্বর (TrxID)\tপরিমাণ (৳)\tঅবস্থা\tঅ্যা"
+    },
+    {
+      "name": "admin/donations renders",
+      "detail": "ডোনেশন ↻ Refresh তারিখ\tনাম\tধরন\tলেনদেন নম্বর (TrxID)\tপরিমাণ (৳)\tঅবস্থা\tঅ্যাকশন"
+    },
+    {
+      "name": "admin/schedules renders",
+      "detail": "মসজিদ সময়সূচি ↻ Refresh তারিখ\tনাম\tমসজিদের নাম\tঅবস্থা\tঅ্যাকশন"
+    },
+    {
+      "name": "admin/records renders",
+      "detail": "নামাজের রেকর্ড ↻ Refresh তারিখ\tনাম\tনামাজ\tঅবস্থা\tমোট পয়েন্ট"
+    },
+    {
+      "name": "admin/prizes renders",
+      "detail": "পুরস্কার ↻ Refresh 21 দিন অবস্থান\tনাম\tজেলা\tমোট পয়েন্ট\tসম্পন্ন 1\tE2E Test User\tDhaka\t0\t0/1"
+    },
+    {
+      "name": "admin/reports renders",
+      "detail": "রিপোর্ট ↻ Refresh CSV ডাউনলোড 📄 users CSV 📄 payments CSV 📄 records CSV 📄 donations CSV"
+    },
+    {
+      "name": "admin API sees pending e2e payment",
+      "detail": "E2E1796199119656"
+    },
+    {
+      "name": "admin verifies payment",
+      "detail": "200"
+    },
+    {
+      "name": "verified payment updates campaign fund",
+      "detail": "{\"users\":3,\"participants\":3,\"fund_21\":200,\"fund_40\":100,\"donations\":0,\"sponsor_fund\":0,\"successful\":0,\"points\":0,\"source\":\"live-database\"}"
+    },
+    {
+      "name": "no browser JavaScript page errors",
+      "detail": ""
+    },
+    {
+      "name": "no failed network requests/5xx",
+      "detail": ""
+    }
+  ],
+  "failures": [],
+  "errors": [],
+  "failed": []
+}
